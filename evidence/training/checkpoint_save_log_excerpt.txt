@@ -1,0 +1,24 @@
+10/25/2026 03:56:48 - INFO - tasks.vla.train_lingbotvla - Distributed checkpoint saved at /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000 successfully!
+10/25/2026 03:56:48 - INFO - tasks.vla.train_lingbotvla - [async_hf] saving HF checkpoint for /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000
+[INFO][lingbotvla.models.module_utils:450] 10/25/2026 03:57:29 >> Model weight splits saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187.
+[INFO|configuration_utils.py:491] 2026-10-25 03:57:29,597 >> Configuration saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/config.json
+[INFO|image_processing_base.py:253] 2026-10-25 03:57:29,598 >> Image processor saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2556] 2026-10-25 03:57:29,598 >> chat template saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/chat_template.jinja
+[INFO|tokenization_utils_base.py:2725] 2026-10-25 03:57:29,599 >> tokenizer config file saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2734] 2026-10-25 03:57:29,599 >> Special tokens file saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/special_tokens_map.json
+[INFO|video_processing_utils.py:600] 2026-10-25 03:57:29,810 >> Video processor saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/video_preprocessor_config.json
+[INFO|processing_utils.py:814] 2026-10-25 03:57:29,811 >> chat template saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/chat_template.jinja
+10/25/2026 03:57:34 - INFO - tasks.vla.train_lingbotvla - [async_hf] HF checkpoint finished for /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000 in 43.64s
+
+Step: 3000/3000 [7:18:02<00:00,  8.76s/it]
+10/25/2026 03:57:35 - INFO - tasks.vla.train_lingbotvla - [async_hf] saving HF checkpoint for /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000
+[INFO][lingbotvla.models.module_utils:450] 10/25/2026 03:58:12 >> Model weight splits saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187.
+[INFO|configuration_utils.py:491] 2026-10-25 03:58:12,197 >> Configuration saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/config.json
+[INFO|image_processing_base.py:253] 2026-10-25 03:58:12,198 >> Image processor saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/preprocessor_config.json
+[INFO|tokenization_utils_base.py:2556] 2026-10-25 03:58:12,198 >> chat template saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/chat_template.jinja
+[INFO|tokenization_utils_base.py:2725] 2026-10-25 03:58:12,199 >> tokenizer config file saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2734] 2026-10-25 03:58:12,199 >> Special tokens file saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/special_tokens_map.json
+[INFO|video_processing_utils.py:600] 2026-10-25 03:58:12,331 >> Video processor saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/video_preprocessor_config.json
+[INFO|processing_utils.py:814] 2026-10-25 03:58:12,331 >> chat template saved in /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000/.hf_ckpt.tmp.3000.5187/chat_template.jinja
+10/25/2026 03:58:16 - INFO - tasks.vla.train_lingbotvla - [async_hf] HF checkpoint finished for /root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025/checkpoints/global_step_3000 in 38.51s
+10/25/2026 03:58:16 - INFO - tasks.vla.train_lingbotvla - [async_hf] summary: {"total": 3, "hf_success": 3, "hf_failed": 0, "eval_submitted": 0, "eval_skipped": 0, "eval_failed": 3, "failures": []}

@@ -1,0 +1,34 @@
+{
+  "norm_path_matches_mapping": true,
+  "arm_dimension": 5,
+  "gripper_dimension": 1,
+  "std_positive": true,
+  "count": 19258,
+  "camera_top_origin": {
+    "observation.images.camera_top": {
+      "origin_keys": "observation.images.fixed"
+    }
+  },
+  "camera_wrist_origin": {
+    "observation.images.camera_wrist_left": {
+      "origin_keys": "observation.images.handeye"
+    }
+  },
+  "prompt_variants": {
+    "Lift the left cup": [
+      "Lift the left cup",
+      "Pick up the left cup.",
+      "Lift the cup on the left."
+    ],
+    "Lift the middle cup": [
+      "Lift the middle cup",
+      "Pick up the middle cup.",
+      "Lift the cup in the middle."
+    ],
+    "Lift the right cup": [
+      "Lift the right cup",
+      "Pick up the right cup.",
+      "Lift the cup on the right."
+    ]
+  }
+}

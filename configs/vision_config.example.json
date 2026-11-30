@@ -1,0 +1,8 @@
+{
+  "base_url": "https://YOUR_PROVIDER/v1",
+  "model": "YOUR_MULTIMODAL_MODEL",
+  "key_file": "C:/private/vision_api.key",
+  "selection_policy": "argmax",
+  "minimum_confidence": 0.8,
+  "supervisor_enabled": false
+}

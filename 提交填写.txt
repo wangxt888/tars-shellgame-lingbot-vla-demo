@@ -1,0 +1,6 @@
+项目技术说明链接：https://github.com/wangxt888/tars-shellgame-lingbot-vla-demo
+
+运行证明材料：upload/01_real_robot_original.png
+备选：upload/02_training_curves_original.png
+
+硬件说明：SO-ARM101主从臂套装，固定RGB相机与腕部RGB相机；Windows本机采集与控制，Ubuntu GPU运行LingBot-VLA推理。

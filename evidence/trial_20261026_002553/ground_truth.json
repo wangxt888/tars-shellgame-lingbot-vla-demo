@@ -1,0 +1,10 @@
+{
+  "trial_id": "20261026_002553_307e4e",
+  "target_before_grasp": "right",
+  "source": "human_reveal",
+  "verified": true,
+  "reveal_frames": 622,
+  "recorded_at": 1792945701.6320128,
+  "reference_image": "final.jpg",
+  "video": "reveal.avi"
+}

@@ -1,0 +1,316 @@
+{
+  "trial_id": "20261026_002553_307e4e",
+  "screenshot": "result_reveal.png",
+  "captured_at": 1792945704.2731643,
+  "reveal_frame_at": 1792945701.631031,
+  "prediction_snapshot": {
+    "trial_id": "20261026_002553_307e4e",
+    "phase": "complete",
+    "updated_at": 1792945654.8033667,
+    "results": {
+      "context_demo": {
+        "status": "complete",
+        "is_demo": true,
+        "source": "astra",
+        "frames_sent": null,
+        "method_executed": false,
+        "completed_at": 1792945612.4260428,
+        "target": "right",
+        "correct": true
+      },
+      "astra": {
+        "status": "complete",
+        "is_demo": false,
+        "model": "gpt-6-astra",
+        "started_at": 1792945581.687696,
+        "target": "right",
+        "confidence": 0.8,
+        "scores": {
+          "left": 0.11,
+          "middle": 0.09,
+          "right": 0.8
+        },
+        "uncertain": true,
+        "initial_target": "middle",
+        "trace": [
+          {
+            "time_seconds": 3.017,
+            "position": "middle",
+            "event": "中杯抬起，清楚露出黄色瓶盖，确认初始目标杯。"
+          },
+          {
+            "time_seconds": 5.749,
+            "position": "middle",
+            "event": "再次展示瓶盖后，中杯原位盖回。"
+          },
+          {
+            "time_seconds": 8.272,
+            "position": "right",
+            "event": "中、右杯交换，目标杯由中移至右。"
+          },
+          {
+            "time_seconds": 10.739,
+            "position": "middle",
+            "event": "此前左、中杯交换不影响目标；随后中、右交换，目标回到中间。"
+          },
+          {
+            "time_seconds": 11.297,
+            "position": "left",
+            "event": "左、中交换，目标由中移至左。"
+          },
+          {
+            "time_seconds": 11.592,
+            "position": "middle",
+            "event": "左、中杯再次交叉移动，目标较可能回到中间；存在运动模糊。"
+          },
+          {
+            "time_seconds": 12.135,
+            "position": "left",
+            "event": "左、中杯继续交换，目标较可能落在左侧。"
+          },
+          {
+            "time_seconds": 13.771,
+            "position": "left",
+            "event": "中、右杯连续交换，左侧目标杯未参与。"
+          },
+          {
+            "time_seconds": 14.33,
+            "position": "middle",
+            "event": "左、中交换，目标由左移至中。"
+          },
+          {
+            "time_seconds": 14.895,
+            "position": "right",
+            "event": "中、右交换，目标由中移至右。"
+          },
+          {
+            "time_seconds": 16.611,
+            "position": "right",
+            "event": "左、中杯连续交换期间，右侧目标杯保持不动。"
+          },
+          {
+            "time_seconds": 17.439,
+            "position": "left",
+            "event": "两侧杯绕过中杯交换，目标由右移至左。"
+          },
+          {
+            "time_seconds": 18.516,
+            "position": "left",
+            "event": "中、右交换，左侧目标杯未参与。"
+          },
+          {
+            "time_seconds": 19.078,
+            "position": "middle",
+            "event": "左、中交换，目标由左移至中。"
+          },
+          {
+            "time_seconds": 19.921,
+            "position": "right",
+            "event": "中、右交换，目标由中移至右。"
+          },
+          {
+            "time_seconds": 20.738,
+            "position": "right",
+            "event": "左、中交换，目标仍在右侧。"
+          },
+          {
+            "time_seconds": 28.551,
+            "position": "right",
+            "event": "之后仅调整杯间距，未见进一步换位，直至末帧。"
+          }
+        ],
+        "reason": "按杯体连续移动跟踪，最可能的最终位置是图片右侧，而非根据手指落点判断。初始瓶盖在中杯下有明确展示；后续交换总体支持右侧，但11至13秒部分交叉过程遮挡、模糊明显，故保留左右中身份误判的可能，标记为不确定。",
+        "model_target": "right",
+        "selection_policy": "argmax",
+        "score_margin": 0.6900000000000001,
+        "tied_candidates": [
+          "right"
+        ],
+        "inference_seconds": 30.01600000000053,
+        "frames_sent": 105,
+        "returned_model": "gpt-6-astra",
+        "completed_at": 1792945612.4260428,
+        "correct": true
+      },
+      "sol": {
+        "status": "complete",
+        "is_demo": false,
+        "model": "gpt-6.1-sol",
+        "started_at": 1792945581.687696,
+        "target": "right",
+        "confidence": 0.48,
+        "scores": {
+          "left": 0.23,
+          "middle": 0.29,
+          "right": 0.48
+        },
+        "uncertain": true,
+        "initial_target": "middle",
+        "trace": [
+          {
+            "time_seconds": 3.017,
+            "position": "middle",
+            "event": "中杯抬起，露出黄色瓶盖，确认初始目标杯。"
+          },
+          {
+            "time_seconds": 5.749,
+            "position": "middle",
+            "event": "再次展示瓶盖后，中杯原位盖回。"
+          },
+          {
+            "time_seconds": 8.557,
+            "position": "right",
+            "event": "中、右杯发生交叉换位，目标杯较可能由中间移至右侧。"
+          },
+          {
+            "time_seconds": 10.201,
+            "position": "right",
+            "event": "随后主要交换左、中杯，右侧目标杯未见参与。"
+          },
+          {
+            "time_seconds": 10.739,
+            "position": "middle",
+            "event": "中、右杯再次交叉，目标杯较可能回到中间。"
+          },
+          {
+            "time_seconds": 12.135,
+            "position": "left",
+            "event": "左、中杯连续交叉换位；按可见运动推断目标较可能到左侧，但遮挡使身份连续性开始不确定。"
+          },
+          {
+            "time_seconds": 14.33,
+            "position": "middle",
+            "event": "右侧一轮换位后又交换左、中杯，目标较可能由左侧到中间。"
+          },
+          {
+            "time_seconds": 14.895,
+            "position": "right",
+            "event": "中、右杯交叉换位，目标较可能到右侧。"
+          },
+          {
+            "time_seconds": 17.719,
+            "position": "left",
+            "event": "左、中杯连续操作后，两侧杯绕过中杯换位；目标较可能随原右杯到左侧。"
+          },
+          {
+            "time_seconds": 19.355,
+            "position": "middle",
+            "event": "中、右杯操作后交换左、中杯，目标较可能到中间。"
+          },
+          {
+            "time_seconds": 19.921,
+            "position": "right",
+            "event": "中、右杯交叉换位，目标较可能到右侧。"
+          },
+          {
+            "time_seconds": 28.551,
+            "position": "right",
+            "event": "之后主要操作左、中杯并整理杯位，最终静止；未见明确的后续目标杯换位。"
+          }
+        ],
+        "reason": "瓶盖最初明确在中杯下。按连续换位的较可能解释，目标最终在画面右侧；但11—17秒存在多次遮挡、模糊和重新抓杯，无法可靠确认每次身份衔接，因此右侧仅为相对最高候选，不能确定。",
+        "model_target": "right",
+        "selection_policy": "argmax",
+        "score_margin": 0.19,
+        "tied_candidates": [
+          "right"
+        ],
+        "inference_seconds": 56.0630000000001,
+        "frames_sent": 64,
+        "returned_model": "gpt-6.1-sol",
+        "completed_at": 1792945638.4591193,
+        "correct": true
+      },
+      "deepseek": {
+        "status": "complete",
+        "is_demo": false,
+        "model": "deepseek-flash",
+        "started_at": 1792945581.687696,
+        "target": "middle",
+        "confidence": 0.42,
+        "scores": {
+          "left": 0.29,
+          "middle": 0.42,
+          "right": 0.29
+        },
+        "uncertain": true,
+        "initial_target": "middle",
+        "trace": [
+          {
+            "time_seconds": 3.57,
+            "position": "middle",
+            "event": "中间杯盖住瓶盖"
+          },
+          {
+            "time_seconds": 5.19,
+            "position": "middle",
+            "event": "中间杯短暂提起后重新盖回"
+          },
+          {
+            "time_seconds": 7.99,
+            "position": "right",
+            "event": "目标杯与右侧杯交换"
+          },
+          {
+            "time_seconds": 10.74,
+            "position": "middle",
+            "event": "目标杯与中间位置杯换回"
+          },
+          {
+            "time_seconds": 11.59,
+            "position": "left",
+            "event": "目标杯与左侧杯交换"
+          },
+          {
+            "time_seconds": 12.69,
+            "position": "middle",
+            "event": "目标杯换回中间"
+          },
+          {
+            "time_seconds": 23.52,
+            "position": "middle",
+            "event": "最后整理后目标仍在中间"
+          }
+        ],
+        "reason": "瓶盖由中间杯盖住；后续虽有多次遮挡和交换，按可见运动链追踪，目标杯最终回到中间位置。因遮挡较多，置信度有限。",
+        "model_target": "middle",
+        "selection_policy": "argmax",
+        "score_margin": 0.13,
+        "tied_candidates": [
+          "middle"
+        ],
+        "inference_seconds": 72.35999999999967,
+        "frames_sent": 64,
+        "returned_model": "deepseek-flash",
+        "completed_at": 1792945654.8013663,
+        "correct": false
+      }
+    },
+    "started_at": 1792945581.687696,
+    "control_source": "astra",
+    "ground_truth": {
+      "trial_id": "20261026_002553_307e4e",
+      "target_before_grasp": "right",
+      "source": "human_reveal",
+      "verified": true,
+      "reveal_frames": 622,
+      "recorded_at": 1792945701.6320128,
+      "reference_image": "final.jpg",
+      "video": "reveal.avi"
+    },
+    "truth_revealed": true
+  },
+  "ground_truth": {
+    "trial_id": "20261026_002553_307e4e",
+    "target_before_grasp": "right",
+    "source": "human_reveal",
+    "verified": true,
+    "reveal_frames": 622,
+    "recorded_at": 1792945701.6320128,
+    "reference_image": "final.jpg",
+    "video": "reveal.avi"
+  },
+  "capture_kind": "actual_gui_window",
+  "includes_demo_card": true,
+  "demo_excluded_from_independent_model_count": true
+}

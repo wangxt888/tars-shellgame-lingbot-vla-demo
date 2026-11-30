@@ -1,0 +1,45 @@
+# 固定相机未镜像画面定义左右，沿用原动作映射。
+states:
+- observation.state.arm.position:
+    origin_keys:
+    - observation.state:
+        start: 0
+        end: 5
+- observation.state.effector.position:
+    origin_keys:
+    - observation.state:
+        start: 5
+        end: 6
+actions:
+- action.arm.position:
+    origin_keys:
+    - action:
+        start: 0
+        end: 5
+    subtract_state: true
+    relative_type: null
+- action.effector.position:
+    origin_keys:
+    - action:
+        start: 5
+        end: 6
+    subtract_state: false
+images:
+- observation.images.camera_top:
+    origin_keys: observation.images.fixed
+- observation.images.camera_wrist_left:
+    origin_keys: observation.images.handeye
+norm_stats: /root/soarm101/lingbot-vla-v2/assets/norm_stats/so101_cup108_20261025.json
+task_prompt_variants:
+  Lift the left cup:
+  - Lift the left cup
+  - Pick up the left cup.
+  - Lift the cup on the left.
+  Lift the middle cup:
+  - Lift the middle cup
+  - Pick up the middle cup.
+  - Lift the cup in the middle.
+  Lift the right cup:
+  - Lift the right cup
+  - Pick up the right cup.
+  - Lift the cup on the right.

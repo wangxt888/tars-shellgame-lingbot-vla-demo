@@ -1,0 +1,34 @@
+{
+  "returncode": 0,
+  "seconds": 26363.824142783997,
+  "world_size": 2,
+  "batch": 32,
+  "micro": 4,
+  "accumulation": 4,
+  "max_steps": 3000,
+  "epochs": 4.98494132308651,
+  "base_lr": 3.5e-05,
+  "expert_peak_lr": 9.899494936611665e-05,
+  "lora_peak_lr": 7e-06,
+  "warmup_steps": 150,
+  "save_steps": 2000,
+  "lora_start_layer": 0,
+  "language_adapted_layers": 36,
+  "vision_frozen": true,
+  "estimated_compute_seconds": 25388.999999999996,
+  "formal_started_beijing": "2026-10-25T04:39:04.367263+08:00",
+  "config": "/root/soarm101/lingbot-vla-v2/configs/so101_cup120_20261025/train_2gpu_b32_3k.yaml",
+  "output": "/root/soarm101/outputs/lingbot_so101_cup108_lora_b32_3k_20261025",
+  "log": "/root/soarm101/logs/cup120_formal_2gpu_b32_3k.log",
+  "initialization": "/root/soarm101/models/lingbot-vla-v2-6b",
+  "checkpoints": {
+    "2000": {
+      "hf_tensors": 1708,
+      "hf_bytes": 12752075718
+    },
+    "3000": {
+      "hf_tensors": 1708,
+      "hf_bytes": 12752075718
+    }
+  }
+}

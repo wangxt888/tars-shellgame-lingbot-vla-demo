@@ -1,0 +1,148 @@
+{
+  "methods": {
+    "baseline": {
+      "correct": 13,
+      "n": 15,
+      "strict_correct": 13,
+      "model_api_mean_seconds": 44.152133333329886,
+      "serial_component_sum_mean_seconds": 44.152133333329886,
+      "usage_with_initialization": {
+        "input_tokens": 708571,
+        "output_tokens": 14440
+      },
+      "uses_samurai": false,
+      "input_reduction_vs_baseline": 0.0
+    },
+    "compact64": {
+      "correct": 7,
+      "n": 15,
+      "strict_correct": 7,
+      "model_api_mean_seconds": 38.49993333332629,
+      "serial_component_sum_mean_seconds": 38.49993333332629,
+      "usage_with_initialization": {
+        "input_tokens": 288553,
+        "output_tokens": 10173
+      },
+      "uses_samurai": false,
+      "input_reduction_vs_baseline": 0.5927676972385265
+    },
+    "event96": {
+      "correct": 10,
+      "n": 15,
+      "strict_correct": 10,
+      "model_api_mean_seconds": 43.51459999999885,
+      "serial_component_sum_mean_seconds": 43.51459999999885,
+      "usage_with_initialization": {
+        "input_tokens": 426441,
+        "output_tokens": 11045
+      },
+      "uses_samurai": false,
+      "input_reduction_vs_baseline": 0.39816757953684245
+    },
+    "init96": {
+      "correct": 9,
+      "n": 15,
+      "strict_correct": 9,
+      "model_api_mean_seconds": 50.21579999999764,
+      "serial_component_sum_mean_seconds": 71.32106666666223,
+      "usage_with_initialization": {
+        "input_tokens": 524364,
+        "output_tokens": 12701
+      },
+      "uses_samurai": false,
+      "input_reduction_vs_baseline": 0.25996971369135913
+    },
+    "sam64": {
+      "correct": 14,
+      "n": 15,
+      "strict_correct": 14,
+      "model_api_mean_seconds": 45.72486666665645,
+      "serial_component_sum_mean_seconds": 117.74826455011498,
+      "usage_with_initialization": {
+        "input_tokens": 399331,
+        "output_tokens": 11096
+      },
+      "uses_samurai": true,
+      "input_reduction_vs_baseline": 0.4364276833231956
+    },
+    "sam96": {
+      "correct": 15,
+      "n": 15,
+      "strict_correct": 14,
+      "model_api_mean_seconds": 37.6613999999982,
+      "serial_component_sum_mean_seconds": 109.68479788345672,
+      "usage_with_initialization": {
+        "input_tokens": 537219,
+        "output_tokens": 11392
+      },
+      "uses_samurai": true,
+      "input_reduction_vs_baseline": 0.24182756562151142
+    },
+    "sam192": {
+      "correct": 14,
+      "n": 15,
+      "strict_correct": 14,
+      "model_api_mean_seconds": 55.603200000008414,
+      "serial_component_sum_mean_seconds": 127.62659788346696,
+      "usage_with_initialization": {
+        "input_tokens": 950883,
+        "output_tokens": 14777
+      },
+      "uses_samurai": true,
+      "input_reduction_vs_baseline": -0.34197278748354076
+    },
+    "adaptive_budget": {
+      "correct": 15,
+      "n": 15,
+      "strict_correct": null,
+      "model_api_mean_seconds": 82.18213333332291,
+      "serial_component_sum_mean_seconds": 154.20553121678145,
+      "usage_with_initialization": {
+        "input_tokens": 877446,
+        "output_tokens": 20885
+      },
+      "uses_samurai": true,
+      "evaluation_type": "对已保存候选做离线路由回放，尚非独立在线运行",
+      "input_reduction_vs_baseline": -0.23833179737810317
+    }
+  },
+  "opening_totals": {
+    "input_tokens": 96312,
+    "output_tokens": 1010,
+    "seconds": 316.5789999999688
+  },
+  "samurai_alone_correct": 12,
+  "tracking_mean_seconds": 50.918131216793945,
+  "repeat_summary": {
+    "sam96": {
+      "correct": 2,
+      "n": 3
+    },
+    "sam64": {
+      "correct": 2,
+      "n": 3
+    },
+    "sam192": {
+      "correct": 3,
+      "n": 3
+    },
+    "adaptive_budget": {
+      "correct": 3,
+      "n": 3,
+      "type": "同一批已保存独立响应的路由回放"
+    }
+  },
+  "audit_request_count": 115,
+  "exploration_responses": {
+    "calls": 115,
+    "input_tokens": 3529779,
+    "output_tokens": 86536
+  },
+  "limitations": [
+    "15段是现有回归集，答案此前已被查看，不能称独立盲测",
+    "候选筛选、格式恢复和输入预算属于开发过程，不能把最高成绩当泛化率",
+    "串行时间为组件相加，不含YOLO检测、上传、采样和等待，不是实际端到端实测",
+    "GPU费用和中转实际单价未知；节省比例仅描述API输入token",
+    "尚未接入实时UI或机械臂，也尚未实现只向MLLM发送疑难局部窗口"
+  ]
+}

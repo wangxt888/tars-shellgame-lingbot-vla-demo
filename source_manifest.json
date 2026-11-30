@@ -1,0 +1,277 @@
+[
+  {
+    "source": "F:\\tracking\\vlm_trial.py",
+    "path": "tracking/vlm_trial.py",
+    "source_sha256": "1be0469ccfc894898db86eaa96ada402a1ce99a2ff6514316e86b4c259b49a42"
+  },
+  {
+    "source": "F:\\tracking\\cup120_formal2_3k.py",
+    "path": "tracking/cup120_formal2_3k.py",
+    "source_sha256": "97bf0b953c226f47c0ca13c4fbe547d5b3db7d4e2ba391a07e8cb83a4642127b"
+  },
+  {
+    "source": "F:\\tracking\\cup120_training_pipeline.py",
+    "path": "tracking/cup120_training_pipeline.py",
+    "source_sha256": "0774846d8899d39ac7008f3aa030cddb0a3d1f1c57716caf9ca1d4547ef6c829"
+  },
+  {
+    "source": "F:\\tracking\\auto_settle.py",
+    "path": "tracking/auto_settle.py",
+    "source_sha256": "8f9a6953db9c4746831aee9948d58642b6dfd15a759ca48ca11741b1aa76c502"
+  },
+  {
+    "source": "F:\\tracking\\cup_comparison.py",
+    "path": "tracking/cup_comparison.py",
+    "source_sha256": "d85b1c3feff0389e36958b043c1b9da332710596773841610f7f79407808e6f4"
+  },
+  {
+    "source": "F:\\tracking\\cup_mllm.py",
+    "path": "tracking/cup_mllm.py",
+    "source_sha256": "85081d97b473e7d38c1fef21f099291ed08fd47b145f869070c90c0adc55dd75"
+  },
+  {
+    "source": "F:\\tracking\\lazy_video_frames.py",
+    "path": "tracking/lazy_video_frames.py",
+    "source_sha256": "06c76311758536bc8c54896c116c2038108a7da0c2bb2b13d01f347f5d0add54"
+  },
+  {
+    "source": "F:\\tracking\\cup_comparison_view.py",
+    "path": "tracking/cup_comparison_view.py",
+    "source_sha256": "94e119ddbe75e87f547b2ed5c9038d44006caab3c30f76166cf865dba3f0e796"
+  },
+  {
+    "source": "F:\\tracking\\shellgame_budget_route.py",
+    "path": "tracking/shellgame_budget_route.py",
+    "source_sha256": "a90c0c328b47318d62a7141148b8b8269f7b56c04789f94d46cb8b3eb8c6ddef"
+  },
+  {
+    "source": "F:\\tracking\\shellgame_explore.py",
+    "path": "tracking/shellgame_explore.py",
+    "source_sha256": "ea8142184651c698d8da89260585e17a5cf47a1bf7e866b628970ef359b9ffc9"
+  },
+  {
+    "source": "F:\\tracking\\cup120_lora.py",
+    "path": "tracking/cup120_lora.py",
+    "source_sha256": "4d48bcdbe50e3fa2f0c6761b086ac98cbe4706c29a9a36add788f0231a4cf6da"
+  },
+  {
+    "source": "F:\\tracking\\split_cup120.py",
+    "path": "tracking/split_cup120.py",
+    "source_sha256": "d92506d67272eddec310930a4f913dd4eb54a9ee4ebda146efad6a81c5002742"
+  },
+  {
+    "source": "F:\\tracking\\preprocess_cup120.py",
+    "path": "tracking/preprocess_cup120.py",
+    "source_sha256": "a049f862b2c9a2fdf1e6537b3f574e976fabc45539c99db6ed23d32cc3a2109a"
+  },
+  {
+    "source": "F:\\tracking\\cup_evidence.py",
+    "path": "tracking/cup_evidence.py",
+    "source_sha256": "74ff5169a0adf2a7b8724b064981c6e700289f46ea509fff84d1727d1c98bde0"
+  },
+  {
+    "source": "F:\\tracking\\vlm_test_ui.py",
+    "path": "tracking/vlm_test_ui.py",
+    "source_sha256": "7f0e8f0e97710f0dce01ba6838ecc0ab5bbed85be0a999f439aabfdfc146c7b7"
+  },
+  {
+    "source": "F:\\tracking\\recording.py",
+    "path": "tracking/recording.py",
+    "source_sha256": "051824d427ec7bf4a7c1ad6030d1055e65af6ab6f51a1f77b912a600efde2901"
+  },
+  {
+    "source": "F:\\tracking\\shellgame_progressive_init.py",
+    "path": "tracking/shellgame_progressive_init.py",
+    "source_sha256": "3e82ed5aa6b0b03c61e768496045152b39b7e95e8aca0adf6b68d51769e8b7a0"
+  },
+  {
+    "source": "F:\\tracking\\samurai_validation_run.py",
+    "path": "tracking/samurai_validation_run.py",
+    "source_sha256": "1e060ebc0f5d98b32889bdc7fb1793bfe22d9a364651a328d13fd48e6e463269"
+  },
+  {
+    "source": "F:\\tracking\\cup120_lr_logging.py",
+    "path": "tracking/cup120_lr_logging.py",
+    "source_sha256": "fd4f80ebbbfa8c028468ca34605709850a459fb4cafe62f88307247b0804d264"
+  },
+  {
+    "source": "F:\\tracking\\samurai_compare_offline.py",
+    "path": "tracking/samurai_compare_offline.py",
+    "source_sha256": "2aee6081e6809ff388cb580fd105b4c067c283999d7066477f2bd16db2380ff9"
+  },
+  {
+    "source": "F:\\tracking\\target_state.py",
+    "path": "tracking/target_state.py",
+    "source_sha256": "82c479a319becdfde528fdff2308e1e4326b0c83b147563765aaa3df420fa316"
+  },
+  {
+    "source": "F:\\tracking\\train_cup120_entry.py",
+    "path": "tracking/train_cup120_entry.py",
+    "source_sha256": "94a839456ae3439da8c751d2fd2f9f2c6a6577f0162b72877628d6394119f0bc"
+  },
+  {
+    "source": "F:\\tracking\\cup120_ddp_compression.py",
+    "path": "tracking/cup120_ddp_compression.py",
+    "source_sha256": "b6b33c584d569cd9bea47a1e2f2e35dd17045a4e15149b27207f756fb304a1d1"
+  },
+  {
+    "source": "F:\\tracking\\cup120_accumulation.py",
+    "path": "tracking/cup120_accumulation.py",
+    "source_sha256": "bc5f7e54c1a6c8c1f77e81369752af3b701f440578d7af1c927cf2bc7677472d"
+  },
+  {
+    "source": "F:\\tracking\\cup_auto_pipeline.py",
+    "path": "tracking/cup_auto_pipeline.py",
+    "source_sha256": "fe308950793feabb492006c72712ce640dfa70ff2d36f033c0702d52318ed72f"
+  },
+  {
+    "source": "F:\\tracking\\cup_supervisor.py",
+    "path": "tracking/cup_supervisor.py",
+    "source_sha256": "88ff4fc56d0c5ba0776942ccc64b2fce10fef4d3f6a732b3d5d2fccde758eaf7"
+  },
+  {
+    "source": "F:\\tracking\\samurai_gpu_compare.py",
+    "path": "tracking/samurai_gpu_compare.py",
+    "source_sha256": "6ce3aebeb6101ed0683fcee0594d7ceac18e30f7985bd1de828804ab03eb6a04"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\capture_readonly.py",
+    "path": "robot/capture_readonly.py",
+    "source_sha256": "4286490ab316d722ea0591fc802628c04e04158c3cd9d230a3ff4bdb22b0ed69"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\ssh_handshake.py",
+    "path": "robot/ssh_handshake.py",
+    "source_sha256": "20537890c1c60a74b99efcc83b2143f305fc7d244235f9719e86def0c4dd8322"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\eval_official_25s.py",
+    "path": "robot/eval_official_25s.py",
+    "source_sha256": "da830c24dd7ad20076028e18416cf8bb3d891fa8c7450d1310ed2c0783bdee7e"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\cup_command_queue.py",
+    "path": "robot/cup_command_queue.py",
+    "source_sha256": "915a2a04fc2f3752eea51737ae435a0e541e1a71a56856586a18dc3693d80b86"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\camera_monitor.py",
+    "path": "robot/camera_monitor.py",
+    "source_sha256": "00368bf14a8f804d3be8ba4e855ce1082e0a87b17458ee10ab4928b0288795f3"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\full_chunk_execution.py",
+    "path": "robot/full_chunk_execution.py",
+    "source_sha256": "2087a89309cc450aaf2898d32464ff21b331312dbb68334d63a4f5d60a6c743c"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\official_ssh_worker.py",
+    "path": "robot/official_ssh_worker.py",
+    "source_sha256": "b74757bfd7932c49e1ba839ce6750f0f584be48b99cfa5ec58e46ff53f4996b4"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\so101.yaml",
+    "path": "configs/so101.yaml",
+    "source_sha256": "4e921637cc450d87303ed600a5940725710c90fc8e523dd197668d8fc6072646"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\so101_cup108_20261025.json",
+    "path": "configs/so101_cup108_20261025.json",
+    "source_sha256": "bc1ffe29fa3cd0efb7d5a1c2d5911bd51b15c9d40e8a7fbd217f6e381127eefc"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\train_2gpu_b32_3k.yaml",
+    "path": "configs/train_2gpu_b32_3k.yaml",
+    "source_sha256": "2e263bf811a3ed88b89c1f62dfb1cd8edf129af942719a51fa1b4dca86742e53"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\formal_2gpu_3k_result.json",
+    "path": "evidence/training/formal_2gpu_3k_result.json",
+    "source_sha256": "e78018553f28308853cc9e9c1c71f10ddcd13c953349b17e3ed43169acfb38ec"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\normalization_mapping_check.json",
+    "path": "evidence/training/normalization_mapping_check.json",
+    "source_sha256": "b916717ec3d0c29f087e1dd9cf4af0c4e00c97ce1e2272e760c230de7261c21b"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\training_metrics_3000.csv",
+    "path": "evidence/training/training_metrics_3000.csv",
+    "source_sha256": "2503b21fe2b5230b1da48513dde2e528f92c0e930abd6232b67fcb2ff78362eb"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\training_curves_3000.png",
+    "path": "evidence/training/training_curves_3000.png",
+    "source_sha256": "0acfa70c1ffcbd1a02b838345db36fe37a984184e2ae39f2ae21289a3b261410"
+  },
+  {
+    "source": "F:\\tracking\\research\\shellgame_explore_20261024\\final_metrics.json",
+    "path": "evidence/evaluation/final_metrics.json",
+    "source_sha256": "c0f9be282c2b35b33550c3e099b3dbd84e7ce23253d7e7411b7cc17ded86c6a9"
+  },
+  {
+    "source": "F:\\tracking\\research\\shellgame_explore_20261024\\all15_strict_scores.json",
+    "path": "evidence/evaluation/all15_strict_scores.json",
+    "source_sha256": "91b9296496d9ca60f1d1dbf2738fb5873c0090f55d0ced82bd48ba3d18c96622"
+  },
+  {
+    "source": "F:\\tracking\\research\\shellgame_explore_20261024\\comparison.md",
+    "path": "evidence/evaluation/comparison.md",
+    "source_sha256": "e870e8d86bce5603ef9dc4e9c066c0fad984d6242dee59b9a707ad6ec302189f"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\result_reveal.png",
+    "path": "evidence/trial_20261026_002553/result_reveal.png",
+    "source_sha256": "6053431e3170a8877cde1f96d342eb7c1bb965169de9533db4be890d1d8ea178"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\result_reveal.json",
+    "path": "evidence/trial_20261026_002553/result_reveal.json",
+    "source_sha256": "85477718621534a33dabd400973aa13ae3fba1ddca59fe92b498bb11d66978a6"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\ground_truth.json",
+    "path": "evidence/trial_20261026_002553/ground_truth.json",
+    "source_sha256": "57223d42c7ed1fe4d98128133d75dedbfcb583f159954d3f05185b7180550985"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\result.json",
+    "path": "evidence/trial_20261026_002553/result.json",
+    "source_sha256": "9cb45ceae6162e8d30576c1c816f19ca8cfddca8f139ca668f5baa6d8c21e871"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\mllm_decision.json",
+    "path": "evidence/trial_20261026_002553/mllm_decision.json",
+    "source_sha256": "e38c0e3fec0be3029c1fc826854d9f14a699364ba8d94b3af699ddcc01bbd90a"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\predictions_grasp_15s.json",
+    "path": "evidence/trial_20261026_002553/predictions_grasp_15s.json",
+    "source_sha256": "a268e627af518b69744561542f7fdb11d65ad2145b6ce94e99e85e1c694c8004"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\predictions_grasp_15s.mp4",
+    "path": "evidence/trial_20261026_002553/predictions_grasp_15s.mp4",
+    "source_sha256": "7c5a1973718c8c2c64876af2fbef57dccc8cd2fe0c3398e9715f9aaa2d456856"
+  },
+  {
+    "source": "F:\\tracking\\research\\ui_live_execution_verified.png",
+    "path": "evidence/original_live_execution.png",
+    "source_sha256": "ce5e1e07d237e2cd8735ede68369865d7de0749f963589fe6fbc380f71e8561d"
+  },
+  {
+    "source": "F:\\tracking\\research\\cup120_cloud_prepare_20261025\\final_artifacts\\training_curves_3000.png",
+    "path": "upload/02_training_curves_original.png",
+    "source_sha256": "0acfa70c1ffcbd1a02b838345db36fe37a984184e2ae39f2ae21289a3b261410"
+  },
+  {
+    "source": "F:\\tracking\\vlm_trials\\20261026_002553_307e4e\\result_reveal.png",
+    "path": "upload/01_real_robot_original.png",
+    "source_sha256": "6053431e3170a8877cde1f96d342eb7c1bb965169de9533db4be890d1d8ea178"
+  },
+  {
+    "source": "F:\\D盘\\vla\\lingbot_so101_setup\\tools\\cup_command_queue.py",
+    "path": "tracking/cup_command_queue.py",
+    "source_sha256": "915a2a04fc2f3752eea51737ae435a0e541e1a71a56856586a18dc3693d80b86"
+  }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.key
+*.pem
+.env
+yuzapi_config.json
+*.safetensors
+*.pt
+*.pth
